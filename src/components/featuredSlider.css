@@ -1,0 +1,15 @@
+.featured-slider-container {
+  width: 100%;
+  overflow: hidden;
+  margin: 20px 0;
+}
+.featured-slider {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+}
+.featured-slide-item {
+  min-width: 220px;
+}

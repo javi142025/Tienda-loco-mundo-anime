@@ -1,0 +1,58 @@
+/* Contenedor de botones */
+.product-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Cada botón misma altura */
+.product-card-actions .btn {
+  flex: 1 1 calc(50% - 10px); /* 2 columnas iguales */
+  text-align: center;
+  padding: 10px;
+  font-size: .9rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Colores */
+.add-cart {
+  background: #4CAF50;
+  color: white;
+}
+
+.view {
+  background: #3f8bfd;
+  color: white;
+}
+
+.edit {
+  background: #f7f7f7;
+  border: 1px solid #bbb;
+  color: #333;
+}
+
+.delete {
+  background: #ff4040;
+  color: white;
+}
+
+.featured {
+  background: #ffb300;
+  color: black;
+}
+
+.featured.active {
+  background: #c97a00;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .product-card-actions .btn {
+    flex: 1 1 100%; /* Botones uno debajo del otro */
+  }
+}

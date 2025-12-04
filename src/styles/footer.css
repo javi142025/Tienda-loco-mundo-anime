@@ -1,0 +1,87 @@
+/* ---------- FOOTER MODERNO ---------- */
+.footer {
+  width: 100%;
+  background: #0a0a0a;
+  color: #eee;
+  padding-top: 40px;
+  margin-top: 50px;
+  border-top: 3px solid #ff7ee5;
+  animation: fadeIn 0.4s ease;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 40px;
+  padding: 0 20px 40px;
+}
+
+/* LOGO */
+.footer-logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #ff8bd9;
+  margin-bottom: 8px;
+}
+
+.footer-text {
+  opacity: 0.8;
+  line-height: 1.5;
+}
+
+/* TITULOS */
+.footer-title {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  color: #ffb0ea;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  opacity: 0.85;
+  transition: 0.2s;
+}
+
+.footer-links li:hover {
+  opacity: 1;
+  transform: translateX(4px);
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #eee;
+}
+
+/* COPYRIGHT */
+.footer-bottom {
+  background: #000;
+  text-align: center;
+  padding: 12px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* ANIMACIÓN */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+  .footer {
+    text-align: center;
+  }
+  .footer-links li {
+    justify-content: center;
+  }
+}
